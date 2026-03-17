@@ -1,0 +1,550 @@
+Symbol	Description
+1AZ.SI	Audience Analytics Limited
+1B0.SI	mm2 Asia Ltd.
+1B1.SI	HC Surgical Specialists Limited
+1D0.SI	Kimly Limited
+1D1.SI	UnUsUaL Limited
+1D3.SI	LifeBrandz Ltd.
+1D4.SI	Aoxin Q & M Dental Group Limited
+1D5.SI	Capital World Limited
+1E3.SI	Sanli Environmental Limited
+1F2.SI	Union Gas Holdings Limited
+1F3.SI	Aspen (Group) Holdings Limited
+1G1.SI	RE&S Holdings Limited
+1H2.SI	Olive Tree Estates Limited
+1H3.SI	Clearbridge Health Limited
+1H8.SI	LY Corporation Limited
+1J0.SI	SLB Development Ltd.
+1J4.SI	JEP Holdings Ltd.
+1J5.SI	Hyphens Pharma International Limited
+1J7.SI	Jawala Inc.
+1L2.SI	Hiap Seng Ind
+1MZ.SI	Nam Cheong Limited
+1R6.SI	Avi-Tech Holdings Limited
+1V3.SI	Mooreast Holdings Ltd.
+1Y1.SI	9R Limited
+40E.SI	Spackman Entertainment Group Limited
+40T.SI	ISEC Healthcare Ltd.
+40V.SI	Alset International Limited
+41B.SI	Huationg Global Limited
+41F.SI	GSS Energy Limited
+41O.SI	LHN Limited
+41T.SI	GCCP Resources Limited
+42C.SI	iX Biopharma Ltd.
+42F.SI	TOTM Technologies Limited
+42L.SI	Taka Jewellery Holdings Limited
+42R.SI	Jumbo Group Limited
+42S.SI	Astaka Holdings Limited
+42T.SI	The Trendlines Group Ltd.
+42W.SI	Zixin Group Holdings Limited
+43B.SI	Secura Group Limited
+43E.SI	VCPlus Limited
+43F.SI	AcroMeta Group Limited
+43Q.SI	Advancer Global Limited
+49B.SI	AMOS Group Limited
+500.SI	Tai Sin Electric Limited
+504.SI	HS Optimus Holdings Limited
+505.SI	AsiaMedic Limited
+528.SI	Second Chance Properties Ltd
+532.SI	DISA Limited
+540.SI	Tung Lok Restaurants (2000) Ltd
+541.SI	Abundance International Limited
+543.SI	Noel Gifts International Ltd
+544.SI	CSE Global Limited
+546.SI	Medtecs International Corporation Limited
+554.SI	King Wan Corporation Limited
+558.SI	UMS Holdings Limited
+564.SI	Spindex Industries Limited
+566.SI	SHS Holdings Ltd.
+569.SI	Vicplas International Ltd
+579.SI	Oceanus Group Limited
+581.SI	Sunrise Shares Holdings Ltd.
+583.SI	Progen Holdings Ltd
+584.SI	AJJ Medtech Holdings Limited
+585.SI	Asian Micro Holdings Limited
+594.SI	CapAllianz Holdings Limited
+595.SI	GKE Corporation Limited
+596.SI	Pavillon Holdings Ltd.
+5AB.SI	Trek 2000 International Ltd
+5AE.SI	Pollux Properties Ltd.
+5AI.SI	H2G Green Limited
+5AL.SI	Annica Holdings Limited
+5AU.SI	AP Oil International Limited
+5CF.SI	OKP Holdings Limited
+5CP.SI	Silverlake Axis Ltd.
+5CR.SI	Asiatic Group (Holdings) Limited
+5DD.SI	Micro-Mechanics (Holdings) Ltd.
+5DM.SI	Ying Li International Real Estate Limited
+5DP.SI	Heeton Holdings Limited
+5DS.SI	Megachem Limited
+5DX.SI	Meta Health Limited
+5E2.SI	Seatrium Ltd
+5EB.SI	CFM Holdings Limited
+5EF.SI	Adventus Holdings Limited
+5EG.SI	Zhongxin Fruit and Juice Limited
+5EV.SI	Hosen Group Ltd.
+5EW.SI	Sevens Atelier Limited
+5F4.SI	Figtree Holdings Limited
+5F7.SI	Wilton Resources Corporation Limited
+5FW.SI	Acesian Partners Limited
+5FX.SI	New Wave Holdings Ltd.
+5G1.SI	EuroSports Global Limited
+5G2.SI	Kim Heng Limited
+5G3.SI	TalkMed Group Limited
+5G4.SI	Rich Capital Holdings Limited
+5G9.SI	Tritech Group Limited
+5GD.SI	Sunpower Group Ltd.
+5GI.SI	Interra Resources Limited
+5GZ.SI	HGH Holdings Ltd.
+5HH.SI	Sinjia Land Limited
+5HV.SI	Koh Brothers Eco Engineering Limited
+5I1.SI	KOP Limited
+5I4.SI	ICP Ltd.
+5IC.SI	Sing Holdings Limited
+5IF.SI	Natural Cool Holdings Limited
+5IG.SI	Gallant Venture Ltd.
+5JK.SI	Hiap Hoe Limited
+5JS.SI	Indofood Agri Resources Ltd.
+5KI.SI	Soup Holdings Limited
+5LE.SI	Sitra Holdings (International) Limited
+5LY.SI	Marco Polo Marine Ltd.
+5ML.SI	Old Chang Kee Ltd.
+5MZ.SI	Kingsmen Creatives Ltd.
+5NF.SI	Mencast Holdings Ltd.
+5NV.SI	Chasen Holdings Limited
+5OI.SI	Japan Foods Holding Ltd.
+5OR.SI	Heatec Jietong Holdings Ltd.
+5OX.SI	Mary Chia Holdings Limited
+5PC.SI	Goodland Group Limited
+5PD.SI	Hengyang Petrochemical Logistics Limited
+5PF.SI	Jason Marine Group Limited
+5PO.SI	Hiap Tong Corporation Ltd.
+5QY.SI	Net Pacific Financial Holdings Limited
+5RA.SI	Asia-Pacific Strategic Investments Limited
+5RC.SI	ES Group (Holdings) Limited
+5RE.SI	Asia Vets Holdings Ltd.
+5SO.SI	Duty Free International Limited
+5SR.SI	Zhongmin Baihui Retail Group Ltd.
+5TP.SI	CNMC Goldmine Holdings Limited
+5TT.SI	Keong Hong Holdings Limited
+5TY.SI	Advanced Systems Automation Limited
+5UA.SI	Luminor Financial Holdings Limited
+5UF.SI	Aspial Lifestyle Limited
+5UL.SI	Atlantic Navigation Holdings (Singapore) Limited
+5UX.SI	Oxley Holdings Limited
+5VC.SI	Kori Holdings Limited
+5VP.SI	GDS Global Limited
+5VS.SI	Hafary Holdings Limited
+5WA.SI	OUE Healthcare Limited
+5WF.SI	ISOTeam Ltd.
+5WH.SI	Rex International Holding Limited
+5WJ.SI	MoneyMax Financial Services Ltd.
+5WV.SI	AsiaPhos Limited
+8A1.SI	Forise International Limited
+8AZ.SI	Aztech Global Ltd.
+8K7.SI	UG Healthcare Corporation Limited
+8YY.SI	Biolidics Limited
+9CI.SI	CapitaLand Investment Limited
+9G2.SI	$ SAM Holdings
+9I7.SI	No Signboard Holdings Ltd.
+9QX.SI	$ BeverlyJCG
+A04.SI	ASL Marine Holdings Ltd.
+A17U.SI	CapitaLand Ascendas REIT
+A26.SI	Sinarmas Land Limited
+A30.SI	Aspial Corporation Limited
+A31.SI	Addvalue Technologies Ltd
+A33.SI	Southern Archipelago Ltd.
+A34.SI	Amara Holdings Limited
+A50.SI	Thomson Medical Group Limited
+A52.SI	AnnAik Limited
+A55.SI	Asia Enterprises Holding Limited
+A7RU.SI	Keppel Infrastructure Trust
+AAJ.SI	Sunmoon Food Company Limited
+ACV.SI	Frasers Hospitality Trust
+ADN.SI	First Sponsor Group Limited
+AGS.SI	The Hour Glass Limited
+AIY.SI	iFAST Corporation Ltd.
+AJ2.SI	Ouhua Energy Holdings Limited
+AJBU.SI	Keppel DC REIT
+AOF.SI	Amplefield Limited
+AP4.SI	Riverstone Holdings Limited
+AU8U.SI	CapitaLand China Trust
+AVX.SI	HL Global Enterprises Limited
+AW9U.SI	First Real Estate Investment Trust
+AWC.SI	Brook Crompton Holdings Ltd.
+AWG.SI	Ascent Bridge Limited
+AWI.SI	Thakral Corporation Ltd
+AWK.SI	Fuxing China Group Limited
+AWV.SI	Captii Limited
+AWX.SI	AEM Holdings Ltd.
+AWZ.SI	Multi-Chem Limited
+AYN.SI	Global Testing Corporation Limited
+AYV.SI	Acma Ltd.
+AZA.SI	IPC Corporation Ltd
+B26.SI	Ban Leong Technologies Limited
+B28.SI	Bonvests Holdings Limited
+B49.SI	World Precision Machinery Limited
+B58.SI	Banyan Tree Holdings Limited
+B61.SI	Bukit Sembawang Estates Limited
+B69.SI	Broadway Industrial Group Limited
+B73.SI	Global Investments Limited
+B9S.SI	CosmoSteel Holdings Limited
+BAI.SI	Digilife Technologies Limited
+BAZ.SI	Lion Asiapac Limited
+BBP.SI	Hor Kew Corporation Limited
+BBW.SI	Azeus Systems Holdings Ltd.
+BCD.SI	China Yuanbang Property Holdings Limited
+BCV.SI	Qian Hu Corporation Limited
+BCY.SI	Powermatic Data Systems Limited
+BCZ.SI	Travelite Holdings Ltd.
+BDA.SI	PNE Industries Ltd
+BDR.SI	Willas-Array Electronics (Holdings) Limited
+BDU.SI	Federal International (2000) Ltd
+BDX.SI	GSH Corporation Limited
+BEC.SI	BRC Asia Limited
+BEI.SI	LHT Holdings Limited
+BEW.SI	JB Foods Limited
+BEZ.SI	Beng Kuang Marine Limited
+BFI.SI	Tiong Seng Holdings Limited
+BFK.SI	Pharmesis International Ltd.
+BFU.SI	Tye Soon Limited
+BHD.SI	China Mining International Limited
+BHK.SI	SIIC Environment Holdings Ltd.
+BHU.SI	SUTL Enterprise Limited
+BIP.SI	Vibrant Group Limited
+BIX.SI	Ellipsiz Ltd
+BJV.SI	Yamada Green Resources Limited
+BJZ.SI	Koda Ltd
+BKA.SI	Sin Heng Heavy Machinery Limited
+BKK.SI	Luxking Group Holdings Limited
+BKW.SI	Datapulse Technology Limited
+BKX.SI	Yongmao Holdings Limited
+BLH.SI	Hai Leck Holdings Limited
+BLR.SI	Darco Water Technologies Limited
+BLS.SI	Hotung Investment Holdings Limited
+BLZ.SI	Advanced Holdings Ltd.
+BMGU.SI	BHG Retail REIT
+BN2.SI	Valuetronics Holdings Limited
+BN4.SI	Keppel Ltd.
+BNE.SI	Kencana Agri Limited
+BPF.SI	YHI International Limited
+BQC.SI	A-Smart Holdings Ltd.
+BQD.SI	Envictus International Holdings Limited
+BQF.SI	XMH Holdings Ltd.
+BQM.SI	Tiong Woon Corporation Holding Ltd
+BQN.SI	BH Global Corporation Limited
+BQP.SI	Southern Packaging Group Limited
+BRD.SI	Sapphire Corporation Limited
+BS6.SI	Yangzijiang Shipbuilding (Holdings) Ltd.
+BSL.SI	Raffles Medical Group Ltd
+BTE.SI	Bund Center Investment Ltd
+BTG.SI	HG Metal Manufacturing Limited
+BTJ.SI	A-Sonic Aerospace Limited
+BTM.SI	Penguin International Limited
+BTOU.SI	Manulife US Real Estate Investment Trust
+BTP.SI	Baker Technology Limited
+BTX.SI	Anchun International Holdings Ltd.
+BUOU.SI	Frasers Logistics & Commercial Trust
+BVA.SI	Top Glove Corporation Bhd.
+BWM.SI	Zheneng Jinjiang Environment Holding Company Limited
+BXE.SI	CDW Holding Limited
+C04.SI	Casa Holdings Limited
+C05.SI	Chemical Industries (Far East) Limited
+C06.SI	CSC Holdings Limited
+C07.SI	Jardine Cycle & Carriage Limited
+C09.SI	City Developments Limited
+C13.SI	CH Offshore Ltd.
+C2PU.SI	Parkway Life Real Estate Investment Trust
+C33.SI	Chuan Hup Holdings Limited
+C38U.SI	CapitaLand Integrated Commercial Trust
+C41.SI	Cortina Holdings Limited
+C52.SI	ComfortDelGro Corporation Limited
+C6L.SI	Singapore Airlines Limited
+C70.SI	City Developments Ltd
+C76.SI	Creative Technology Ltd
+C8R.SI	Jiutian Chemical Group Limited
+C9Q.SI	Sinostar PEC Holdings Limited
+CC3.SI	StarHub Ltd
+CEDU.SI	Dasin Retail Trust
+CGN.SI	Best World International Limited
+CHJ.SI	Uni-Asia Group Limited
+CHZ.SI	HRnetGroup Limited
+CJLU.SI	NetLink NBN Trust
+CLN.SI	APAC Realty Limited
+CMOU.SI	Keppel Pacific Oak US REIT
+CNE.SI	MindChamps PreSchool Limited
+CRPU.SI	Sasseur Real Estate Investment Trust
+CTO.SI	Hong Lai Huat Group Limited
+CWBU.SI	Cromwell European Real Estate Investment Trust
+CWCU.SI	Cromwell European Real Estate Investment Trust
+CXS.SI	UOBAM Ping An ChiNext ETF
+CY6U.SI	CapitaLand India Trust
+CYW.SI	TrickleStar Limited
+D01.SI	DFI Retail Group Holdings Limited
+D03.SI	Del Monte Pacific Limited
+D05.SI	DBS Group Holdings Ltd
+D5IU.SI	Lippo Malls Indonesia Retail Trust
+D8DU.SI	First Ship Lease Trust
+DCRU.SI	Digital Core REIT
+DHLU.SI	Daiwa House Logistics Trust
+DM0.SI	PSC Corporation Ltd.
+DU4.SI	Mermaid Maritime Public Company Limited
+E27.SI	The Place Holdings Limited
+E28.SI	Frencken Group Limited
+E3B.SI	Wee Hur Holdings Ltd.
+E5H.SI	Golden Agri-Resources Ltd
+E6R.SI	Samko Timber Limited
+E9L.SI	Joyas International Holdings Limited
+EB5.SI	First Resources Limited
+EHG.SI	Econ Healthcare (Asia) Limited
+EMI.SI	Emperador Inc.
+ENV.SI	LS 2 Holdings Limited
+ER0.SI	KSH Holdings Limited
+ESG.SI	Lion-OCBC Securities Singapore Low Carbon ETF
+ESU.SI	Lion-OCBC Securities Singapore Low Carbon ETF
+F03.SI	Food Empire Holdings Limited
+F10.SI	F J Benjamin Holdings Ltd
+F13.SI	Fu Yu Corporation Limited
+F17.SI	GuocoLand Limited
+F1E.SI	Low Keng Huat (Singapore) Limited
+F34.SI	Wilmar International Limited
+F83.SI	COSCO SHIPPING International (Singapore) Co., Ltd.
+F86.SI	MYP Ltd.
+F99.SI	Fraser and Neave, Limited
+F9D.SI	Boustead Singapore Limited
+FQ7.SI	Jasper Investments Limited
+FRQ.SI	Singapore Paincare Holdings Limited
+G07.SI	Great Eastern Holdings Limited
+G0I.SI	Nam Lee Pressed Metal Industries Limited
+G13.SI	Genting Singapore Limited
+G20.SI	GP Industries Limited
+G50.SI	Grand Banks Yachts Limited
+G92.SI	China Aviation Oil (Singapore) Corporation Ltd
+GRQ.SI	Don Agro International Limited
+GU5.SI	China Kunda Technology Holdings Limited
+H02.SI	Haw Par Corporation Limited
+H07.SI	Stamford Land Corporation Ltd
+H12.SI	Hotel Royal Limited
+H13.SI	Ho Bee Land Limited
+H15.SI	Hotel Properties Limited
+H18.SI	Hotel Grand Central Limited
+H20.SI	Hoe Leong Corporation Ltd.
+H22.SI	Hong Leong Asia Ltd.
+H30.SI	Hong Fok Corporation Limited
+H78.SI	Hongkong Land Holdings Limited
+HMN.SI	CapitaLand Ascott Trust
+HQU.SI	Oiltek International Limited
+I06.SI	Intraco Limited
+I07.SI	ISDN Holdings Limited
+I11.SI	Renaissance United Limited
+I15.SI	Isetan (Singapore) Limited
+I49.SI	IFS Capital Limited
+ICM.SI	iShares MSCI Asia ex Japan Climate Action ETF
+ICU.SI	iShares MSCI Asia ex Japan Climate Action ETF
+IX2.SI	PEC Ltd.
+J03.SI	Jadason Enterprises Ltd
+J2T.SI	Hock Lian Seng Holdings Limited
+J36.SI	Jardine Matheson Holdings Limited
+J69U.SI	Frasers Centrepoint Trust
+J85.SI	CDL Hospitality Trusts
+J91U.SI	ESR-LOGOS REIT
+JJJ.SI	A Lion-Nomura Japan S$
+JLB.SI	Grand Venture Technology Limited
+JUS.SI	A Lion-Nomura Japan US$
+JYEU.SI	Lendlease Global Commercial REIT
+K03.SI	Khong Guan Limited
+K29.SI	Karin Technology Holdings Limited
+K71U.SI	Keppel REIT
+K75.SI	Koh Brothers Group Limited
+KJ5.SI	BBR Holdings (S) Ltd
+KUO.SI	International Cement Group Ltd.
+KUX.SI	OIO Holdings Limited
+L02.SI	Metis Energy Limited
+L19.SI	Lum Chang Holdings Limited
+L23.SI	Enviro-Hub Holdings Ltd.
+L38.SI	AF Global Limited
+LCS.SI	CSOP CGS-CIMB FTSE Asia Pacific Low Carbon Index ETF
+LCU.SI	CSOP CGS-CIMB FTSE Asia Pacific Low Carbon Index ETF
+LJ3.SI	OUE Limited
+LMS.SI	LMS Compliance Ltd.
+LS9.SI	Leader Environmental Technologies Limited
+LSS.SI	Phillip MSCI Singapore Daily (2X) Leveraged Product
+LVR.SI	17LIVE GROUP
+LYY.SI	SinoCloud Group Limited
+M01.SI	Metro Holdings Limited
+M03.SI	Miyoshi Limited
+M04.SI	Mandarin Oriental International Limited
+M05.SI	MTQ Corporation Limited
+M11.SI	Manufacturing Integration Technology Ltd
+M14.SI	InnoTek Limited
+M15.SI	Matex International Limited
+M1GU.SI	Sabana Industrial Real Estate Investment Trust
+M44U.SI	Mapletree Logistics Trust
+MCN.SI	PHIL-CU MS CHINA A50 S$
+ME8U.SI	Mapletree Industrial Trust
+MF6.SI	Mun Siong Engineering Limited
+MR7.SI	Nordic Group Limited
+MV4.SI	Mewah International Inc.
+MXNU.SI	Elite UK REIT
+MZH.SI	Nanofilm Technologies International Limited
+N01.SI	Nera Telecommunications Ltd
+N02.SI	NSL Ltd
+N08.SI	New Toyo International Holdings Ltd
+N0Z.SI	Combine Will International Holdings Limited
+N2IU.SI	Mapletree Pan Asia Commercial Trust
+N32.SI	Nippecraft Limited
+NC2.SI	Sri Trang Agro-Industry Public Company Limited
+NEX.SI	Reclaims Global Limited
+NHD.SI	Jubilee Industries Holdings Ltd.
+NIO.SI	NIO Inc.
+NLC.SI	5E Resources Limited
+NO4.SI	Dyna-Mac Holdings Ltd.
+NPL.SI	$ Niks Prof
+NPW.SI	Malaysia Smelting Corporation Berhad
+NR7.SI	Raffles Education Limited
+NS8U.SI	Hutchison Port Holdings Trust
+NXR.SI	iWOW Technology Limited
+O08.SI	Ossia International Limited
+O10.SI	Far East Orchard Limited
+O39.SI	Oversea-Chinese Banking Corporation Limited
+O5RU.SI	AIMS APAC REIT
+O9E.SI	Parkson Retail Asia Limited
+OAJ.SI	Fortress Minerals Limited
+ODBU.SI	United Hampshire US Real Estate Investment Trust
+OMK.SI	Vividthree Holdings Ltd.
+OTS.SI	OTS Holdings Limited
+OTX.SI	Medinex Limited
+OU8.SI	Centurion Corporation Limited
+OV8.SI	Sheng Siong Group Ltd
+OXMU.SI	Prime US REIT
+OYY.SI	PropNex Limited
+P15.SI	Pacific Century Regional Developments Limited
+P34.SI	Delfi Limited
+P36.SI	Pan Hong Holdings Group Limited
+P40U.SI	Starhill Global Real Estate Investment Trust
+P52.SI	Pan-United Corporation Ltd
+P74.SI	China Kangda Food Company Limited
+P7VU.SI	Hutchison Port Holdings Trust
+P8A.SI	Cordlife Group Limited
+P8Z.SI	Bumitama Agri Ltd.
+P9D.SI	Civmec Limited
+PH0.SI	Hatten Land Limited
+PPC.SI	ProsperCap Corporation Limited
+PRH.SI	Livingstone Health Holdings Limited
+Q01.SI	QAF Limited
+Q0F.SI	IHH Healthcare Berhad
+Q0X.SI	Ley Choon Group Holdings Limited
+Q5T.SI	Far East Hospitality Trust
+QC7.SI	Q & M Dental Group (Singapore) Limited
+QES.SI	China Sunsine Chemical Holdings Ltd.
+QNS.SI	Southern Alliance Mining Ltd.
+QS9.SI	Global Invacom Group Limited
+QSD.SI	Resources Global Development Limited
+QZG.SI	Accrelist Ltd.
+R14.SI	Eneco Energy Limited
+RE4.SI	Geo Energy Resources Limited
+RQ1.SI	Overseas Education Limited
+RXS.SI	Pacific Radiance Ltd.
+S07.SI	Shangri-La Asia Limited
+S08.SI	Singapore Post Limited
+S19.SI	Singapore Shipping Corporation Limited
+S20.SI	The Straits Trading Company Limited
+S23.SI	Singapura Finance Ltd
+S29.SI	Stamford Tyres Corporation Limited
+S35.SI	Sing Investments & Finance Limited
+S3N.SI	OKH Global Ltd.
+S41.SI	Hong Leong Finance Limited
+S44.SI	EnGro Corporation Limited
+S45U.SI	Singapore Index Fund
+S56.SI	Samudera Shipping Line Ltd
+S58.SI	SATS Ltd.
+S59.SI	SIA Engineering Company Limited
+S61.SI	SBS Transit Ltd
+S63.SI	Singapore Technologies Engineering Ltd
+S68.SI	Singapore Exchange Limited
+S69.SI	Serial System Ltd
+S71.SI	Sunright Limited
+S7OU.SI	Asian Pay Television Trust
+S7P.SI	Soilbuild Construction Group Ltd.
+S85.SI	Straco Corporation Limited
+SCY.SI	CSOP CSI STAR and CHINEXT 50 Index ETF
+SEJ.SI	NoonTalk Media Limited
+SES.SI	Shanaya Limited
+SGR.SI	$ Sheffield Green
+SHD.SI	CSOP Huatai - PineBridge SSE Dividend Index ETF
+SK6U.SI	Paragon REIT
+SQQ.SI	CSOP iEdge Southeast Asia+ TECH Index ETF
+SQU.SI	CSOP iEdge Southeast Asia+ TECH Index ETF
+SSS.SI	Phillip MSCI Singapore Daily (-1X) Inverse Product
+T12.SI	Tat Seng Packaging Group Ltd
+T13.SI	RH PetroGas Limited
+T14.SI	Tianjin Pharmaceutical Da Ren Tang Group Corporation Limited
+T15.SI	Tan Chong International Limited
+T24.SI	Tuan Sing Holdings Limited
+T41.SI	TeleChoice International Limited
+T55.SI	TIH Limited
+T6I.SI	ValueMax Group Limited
+T82U.SI	Suntec Real Estate Investment Trust
+TADD.SI	t AIS TH SDR
+TATD.SI	Airports Of Thailand PLC
+TCPD.SI	CP All PCL
+TCU.SI	Credit Bureau Asia Limited
+TDED.SI	t Delta TH SDR
+TGED.SI	t Gulf TH SDR
+TKKD.SI	t Kasikorn Bank TH SDR
+TPED.SI	PTT Exploration & Production PCL
+TQ5.SI	Frasers Property Limited
+TS0U.SI	OUE Real Estate Investment Trust
+TSCD.SI	t Siam Cement TH SDR
+TSH.SI	TSH Resources Berhad
+TVV.SI	OxPay Financial Limited
+TWL.SI	Memiontec Holdings Ltd.
+U06.SI	Singapore Land Group Limited
+U09.SI	Avarga Limited
+U10.SI	UOB-Kay Hian Holdings Limited
+U11.SI	United Overseas Bank Limited
+U13.SI	United Overseas Insurance Limited
+U14.SI	UOL Group Limited
+U77.SI	Sarine Technologies Ltd.
+U96.SI	Sembcorp Industries Ltd
+U9E.SI	China Everbright Water Limited
+UD1U.SI	IREIT Global
+UD2.SI	Japfa Ltd.
+URR.SI	Sim Leisure Group Ltd.
+UUK.SI	Pasture Holdings Ltd.
+V03.SI	Venture Corporation Limited
+V2Y.SI	V2Y Corporation Ltd.
+V3M.SI	Metech International Limited
+V7R.SI	Resources Global Development Limited
+V8Y.SI	Quantum Healthcare Limited
+VC2.SI	Olam Group Limited
+VI2.SI	Trans-China Automotive Holdings Limited
+VND.SI	CF VN 30 SC ETF US$
+VNM.SI	CF VN 30 SC ETF SG$
+W05.SI	Wing Tai Holdings Limited
+WJP.SI	VICOM Ltd
+WKS.SI	$ WinkingStudios
+WPC.SI	Vallianz Holdings Limited
+XHV.SI	Axington Inc
+XJB.SI	G.H.Y Culture & Media Holding Co., Limited
+XZL.SI	ARA US Hospitality Trust
+Y03.SI	Yeo Hiap Seng Limited
+Y35.SI	AnAn International Limited
+Y3D.SI	mDR Limited
+Y45.SI	SMI Vantage Limited
+Y8E.SI	Samurai 2K Aerosol Limited
+Y92.SI	Thai Beverage Public Company Limited
+YF8.SI	Yangzijiang Financial Holding Ltd.
+YK9.SI	YKGI Limited
+YLD.SI	Lion-OSPL APAC Fin S$
+YLU.SI	Lion-OSPL APAC Fin US$
+YYB.SI	Bacui Technologies International Ltd.
+YYN.SI	Plato Capital Limited
+Z25.SI	Yanlord Land Group Limited
+Z4D.SI	Medi Lifestyle Limited
+Z59.SI	Yoma Strategic Holdings Ltd.
+Z74.SI	Singapore Telecommunications Limited
+Z77.SI	Singapore Telecommunications Limited
+ZB9.SI	Union Steel Holdings Limited
+ZKX.SI	Ever Glory United Holdings Limited
+ZXY.SI	Alpina Holdings Limited
